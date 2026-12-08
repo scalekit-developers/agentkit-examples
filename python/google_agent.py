@@ -1,7 +1,7 @@
 """
-Google (Gmail) Agent Auth Example
+Google (Gmail) AgentKit Example
 ----------------------------------
-Demonstrates using Scalekit Agent Auth to authenticate an AI agent
+Demonstrates using Scalekit to authenticate an AI agent
 and fetch the last 5 unread Gmail messages on behalf of a user.
 
 Setup:
@@ -10,7 +10,7 @@ Setup:
 Required env vars (.env):
     SCALEKIT_CLIENT_ID
     SCALEKIT_CLIENT_SECRET
-    SCALEKIT_ENV_URL
+    SCALEKIT_ENVIRONMENT_URL
 
 Note: Gmail does NOT require dashboard setup — it works out of the box.
 """

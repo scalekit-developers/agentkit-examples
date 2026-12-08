@@ -2,8 +2,7 @@
  * Anthropic Claude agent with Scalekit-authenticated Gmail tools.
  * Run: npx tsx javascript/frameworks/anthropic/agent.ts
  */
-import { ScalekitClient } from '@scalekit-sdk/node'
-import { ConnectorStatus } from '@scalekit-sdk/node/lib/pkg/grpc/scalekit/v1/connected_accounts/connected_accounts_pb.js'
+import { ScalekitClient, ConnectorStatus } from '@scalekit-sdk/node'
 import Anthropic from '@anthropic-ai/sdk'
 import 'dotenv/config'
 

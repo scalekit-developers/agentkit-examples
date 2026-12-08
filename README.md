@@ -1,10 +1,10 @@
-# Scalekit Agent Auth Examples
+# AgentKit Examples
 
-This repository hosts examples of the agent auth capabilities of Scalekit.
+This repository hosts examples of AgentKit on Scalekit.
 
 **Note: This project is a work in progress.**
 
-## What is Agent Auth?
+## What is AgentKit?
 
 Scalekit provides auth and actions on behalf of users, with 600+ connectors and 35,000+ tools. These examples show the OAuth lifecycle: authorization, token storage, and automatic refresh.
 
@@ -207,7 +207,7 @@ After running scripts, use output to update docs safely:
 
 All scripts require a one-time connection setup in the Scalekit Dashboard before running.
 
-1. Go to **Scalekit Dashboard → Agent Auth → Connections**
+1. Go to **Scalekit Dashboard → AgentKit → Connections**
 2. Click **+ Create Connection**
 3. Select the connector and set the **Connection Name** exactly as shown below:
 

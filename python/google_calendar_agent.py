@@ -1,7 +1,7 @@
 """
-Google Calendar Agent Auth Example
+Google Calendar AgentKit Example
 -------------------------------------
-Demonstrates using Scalekit Agent Auth to authenticate an AI agent
+Demonstrates using Scalekit to authenticate an AI agent
 and interact with Google Calendar on behalf of a user:
   - List upcoming events
   - Create a new event
@@ -12,10 +12,10 @@ Setup:
 Required env vars (.env):
     SCALEKIT_CLIENT_ID
     SCALEKIT_CLIENT_SECRET
-    SCALEKIT_ENV_URL
+    SCALEKIT_ENVIRONMENT_URL
 
 Dashboard setup required (one-time):
-    Scalekit Dashboard → Agent Auth → Connections → + Create Connection
+    Scalekit Dashboard → AgentKit → Connections → + Create Connection
     → Select "Google Calendar" → Connection Name: "google-calendar" → Save
 """
 

@@ -2,8 +2,7 @@
  * Vercel AI SDK agent with Scalekit-authenticated Gmail tools.
  * Run: npx tsx javascript/frameworks/vercel-ai/agent.ts
  */
-import { ScalekitClient } from '@scalekit-sdk/node'
-import { ConnectorStatus } from '@scalekit-sdk/node/lib/pkg/grpc/scalekit/v1/connected_accounts/connected_accounts_pb.js'
+import { ScalekitClient, ConnectorStatus } from '@scalekit-sdk/node'
 import { createOpenAICompatible } from '@ai-sdk/openai-compatible'
 import { generateText, jsonSchema, stepCountIs, tool } from 'ai'
 import 'dotenv/config'

@@ -33,6 +33,7 @@ if connected_account.status != "ACTIVE":
 tool_response = actions.execute_tool(
     tool_name="gmail_fetch_mails",
     identifier="user_123",
+    connection_name="gmail",
     tool_input={
         "query": "is:unread",
         "max_results": 5,
