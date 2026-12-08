@@ -11,7 +11,7 @@ Required env vars (.env):
     SCALEKIT_CLIENT_ID, SCALEKIT_CLIENT_SECRET, SCALEKIT_ENVIRONMENT_URL
 
 Dashboard setup:
-    Agent Auth → Connections → + Create Connection → Gmail → Name: "gmail"
+    AgentKit → Connections → + Create Connection → Gmail → Name: "gmail"
 """
 
 import os

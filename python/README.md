@@ -57,7 +57,7 @@ python daily_briefing_agent.py
 
 All scripts require a one-time connection setup in the Scalekit Dashboard before they can run.
 
-1. Go to **Scalekit Dashboard → Agent Auth → Connections**
+1. Go to **Scalekit Dashboard → AgentKit → Connections**
 2. Click **+ Create Connection**
 3. Create each connector with the exact Connection Name shown below:
 

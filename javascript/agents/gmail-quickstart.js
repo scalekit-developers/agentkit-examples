@@ -1,14 +1,13 @@
 /**
- * Gmail Agent Auth quickstart: connect a Gmail account via Scalekit and list unread messages.
+ * Gmail AgentKit quickstart: connect a Gmail account via Scalekit and list unread messages.
  *
  * Run: node agents/gmail-quickstart.js (from the javascript/ directory)
  * Setup: copy .env.example to .env and set SCALEKIT_* variables. In Scalekit, create a
- *        Gmail connection named "gmail" (Agent Auth → Connections).
+ *        Gmail connection named "gmail" (AgentKit → Connections).
  *
  * Dependencies: npm install (see package.json)
  */
-import { ScalekitClient } from '@scalekit-sdk/node';
-import { ConnectorStatus } from '@scalekit-sdk/node/lib/pkg/grpc/scalekit/v1/connected_accounts/connected_accounts_pb.js';
+import { ScalekitClient, ConnectorStatus } from '@scalekit-sdk/node';
 import 'dotenv/config';
 
 const envUrl = process.env.SCALEKIT_ENVIRONMENT_URL;

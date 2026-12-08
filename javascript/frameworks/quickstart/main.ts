@@ -2,8 +2,7 @@
  * Quickstart: fetch last 5 unread Gmail messages via Scalekit.
  * Run: npx tsx javascript/frameworks/quickstart/main.ts
  */
-import { ScalekitClient } from '@scalekit-sdk/node'
-import { ConnectorStatus } from '@scalekit-sdk/node/lib/pkg/grpc/scalekit/v1/connected_accounts/connected_accounts_pb.js'
+import { ScalekitClient, ConnectorStatus } from '@scalekit-sdk/node'
 import 'dotenv/config'
 
 const scalekit = new ScalekitClient(
